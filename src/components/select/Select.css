@@ -1,0 +1,52 @@
+.select-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.select-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.select-required {
+  color: #dc2626;
+  margin-left: 0.25rem;
+}
+
+.custom-select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: all 0.2s;
+  font-family: inherit;
+  background: white;
+  cursor: pointer;
+}
+
+.custom-select:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.1);
+}
+
+.custom-select.select-error {
+  border-color: #dc2626;
+}
+
+.custom-select.select-error:focus {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+.select-error-message {
+  font-size: 0.75rem;
+  color: #dc2626;
+}
+
+.custom-select:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
